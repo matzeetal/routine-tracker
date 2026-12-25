@@ -4,7 +4,7 @@
  * Versionsnummer im CACHE-Namen = VERSION in app.js = ?v= in index.html (pruefen.sh achtet darauf).
  * Jede neue Datei der App (pdf.js, Bilder, Vorlagen) hier in DATEIEN eintragen – fehlt eine, scheitert der Offline-Speicher.
  */
-const CACHE = 'routine-tracker-v1.0';
+const CACHE = 'routine-tracker-v1.1';
 const DATEIEN = [
   './',
   'index.html',

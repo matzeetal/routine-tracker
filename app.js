@@ -3,7 +3,7 @@
  * Routine-Tracker – 12 Wochen, Montag bis Sonntag, zum Antippen. Grundgerüst aus ~/Documents/Projekte/_vorlage-app.
  * Alle Daten bleiben im Speicher dieses Geräts (localStorage). Nichts wird ins Internet geschickt.
  */
-const VERSION = '1.0'; // zusammen mit ?v= in index.html und CACHE in sw.js hochzählen
+const VERSION = '1.1'; // zusammen mit ?v= in index.html und CACHE in sw.js hochzählen
 const APP = { id: 'routine-tracker', name: 'Routine-Tracker', kurz: 'Routine' };
 
 /* ================= Start-Protokoll ================= */

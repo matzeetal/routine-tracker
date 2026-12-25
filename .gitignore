@@ -1,0 +1,9 @@
+# Kontaktdaten (Telefon, E-Mail, Adressen) bleiben nur auf dem Mac – nicht veröffentlichen
+vorbelegung.js
+vorbelegung/
+
+# Sicherungen aus der App nie ins Repo
+*Sicherung*.json
+
+# macOS
+.DS_Store
